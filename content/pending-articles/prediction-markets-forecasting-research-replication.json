@@ -1,0 +1,128 @@
+{
+  "slug": "prediction-markets-forecasting-research-replication",
+  "title": "어떤 연구 결과가 믿을 만할까: 예측 시장으로 본 재현 가능성",
+  "subtitle": "예측 시장이 심리학 연구 44건의 재현 여부를 잘 예측했지만, 고전 연구 28건에서는 실제 재현률(57%)보다 낙관적으로 예측하고 정확도도 제한적이었다는 연구",
+  "excerpt": "예측 시장은 심리학 연구 44건의 재현 결과를 잘 예측하고 개별 설문보다 나은 성과를 보였습니다. 그러나 고전 연구 28건을 대상으로 한 후속 연구에서 실제 재현률은 57%였던 반면 예측 시장은 70%, 설문은 65%로 예상했고, 예측과 결과의 상관은 시사적인 수준에 그쳤습니다.",
+  "category": "행동경제학",
+  "tags": [
+    "예측 시장",
+    "재현 가능성",
+    "집단 지성",
+    "연구 신뢰성",
+    "정보 판단"
+  ],
+  "reading_minutes": 7,
+  "difficulty": "중급",
+  "hero_kicker": "판단 연구 · 근거를 판단하기",
+  "content_blocks": [
+    {
+      "kind": "paragraph",
+      "text": "'연구에 따르면 이렇게 하면 돈을 더 모을 수 있다.' 재테크 기사나 책에서 이런 문장을 자주 봅니다. 그런데 발표된 연구 결과가 다시 실험해도 같은 결과로 나올지는 생각보다 불확실합니다. 그렇다면 우리는 어떤 연구 결과가 믿을 만한지 미리 가늠할 수 있을까요? 이 글은 사람들이 돈을 걸고 거래하는 '예측 시장'과 설문 조사로 연구의 재현 여부를 예측해 본 두 연구를 살펴봅니다."
+    },
+    {
+      "kind": "heading",
+      "text": "예측 시장은 재현 여부를 꽤 잘 맞혔다"
+    },
+    {
+      "kind": "paragraph",
+      "text": "안나 드레베르(Anna Dreber), 토마스 파이퍼(Thomas Pfeiffer) 등은 'Using prediction markets to estimate the reproducibility of scientific research'(Proceedings of the National Academy of Sciences, 2015)에서, 주요 심리학 학술지에 실렸고 대규모 재현 프로젝트에서 다시 검증된 연구 44건의 재현 여부를 예측하는 예측 시장을 운영했습니다."
+    },
+    {
+      "kind": "paragraph",
+      "text": "연구자들은 예측 시장이 재현 결과를 잘 예측했고, 시장 참여자들의 개별 예측을 모은 설문보다 더 나은 성과를 보였다고 보고했습니다. 또한 예측 시장 자료로 추정해 보니 심리학에서 검증되는 가설들은 사전에 참일 확률이 대체로 낮았고(중앙값 9%), '통계적으로 유의한' 결과라도 검정력이 충분한 재현 연구로 확인되어야 참일 확률이 높아진다고 보고했습니다."
+    },
+    {
+      "kind": "heading",
+      "text": "고전 연구 28건에서는 예측이 덜 정확했다"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Subramanya Prasad Chandrashekar, 안나 드레베르, 길라드 펠드먼(Gilad Feldman) 등은 'Using prediction markets and forecasting surveys to predict 28 replication outcomes of classic articles in social psychology and judgement and decision making'(Royal Society Open Science, 2026)에서 사회심리학과 판단·의사결정 분야의 많이 인용된 고전 논문 실험 28건의 재현 여부를 예측 시장과 예측 설문으로 예측하게 했습니다."
+    },
+    {
+      "kind": "paragraph",
+      "text": "28건 중 16건(57%)이 재현 성공 기준(원 연구와 같은 방향, p<0.05)을 충족했는데, 예측 시장은 70%, 설문은 65%가 재현될 것으로 예측해 실제보다 낙관적이었습니다. 재현 결과와 예측 시장 가격의 상관(r=0.43)과 설문 평균 믿음의 상관(r=0.26)은 '시사적인 증거' 수준에 그쳤습니다. 연구자들은 예측 시장이 재현 결과를 어느 정도 예측할 수 있지만 완벽과는 거리가 멀며, 실제로 재현 연구를 수행하는 것이 발표된 결과의 신뢰성에 대해 훨씬 더 많은 정보를 준다고 결론지었습니다."
+    },
+    {
+      "kind": "callout",
+      "title": "근거 유형",
+      "text": "두 연구 모두 실제 재현 연구 결과와 예측 시장·설문 예측을 비교한 연구입니다. 드레베르 등(2015)은 44건, Chandrashekar 등(2026)은 28건의 재현 결과를 대상으로 했습니다."
+    },
+    {
+      "kind": "heading",
+      "text": "이 결과를 어디까지 믿어야 하나"
+    },
+    {
+      "kind": "paragraph",
+      "text": "두 연구는 집단의 판단이 연구 결과의 신뢰성을 가늠하는 데 어느 정도 도움이 될 수 있음을 보여 주지만, 예측 대상이 각각 44건, 28건으로 많지 않고 정확도도 연구마다 달랐습니다. 특히 2026년 연구에서 예측자들은 실제보다 더 많은 연구가 재현될 것이라고 낙관했습니다. 따라서 '전문가나 시장이 믿으면 믿을 만하다'고 보기보다, 집단 예측도 출발점일 뿐 직접적인 재현 증거를 대신하지는 못한다고 보는 것이 적절합니다."
+    },
+    {
+      "kind": "heading",
+      "text": "내 돈 문제로 옮겨 읽기"
+    },
+    {
+      "kind": "paragraph",
+      "text": "재테크 정보에는 '연구 결과'라는 말이 자주 붙지만, 그 결과가 다시 확인되었는지는 잘 언급되지 않습니다. 이 연구들은 두 가지 점검을 제안합니다. 첫째, 하나의 연구 결과에 근거한 조언은 아직 확정된 사실이 아닐 수 있으므로, 같은 결과가 다른 연구나 재현 연구에서도 확인되었는지 찾아보는 것입니다. 둘째, 많은 사람이 믿는다는 사실만으로 그 결과가 옳다고 판단하지 않는 것입니다. 고전 연구 28건 중 실제 재현률은 57%였지만 예측자들은 더 높게 예상했습니다. 중요한 돈 결정을 '연구에 따르면'이라는 근거로 내리기 전에, 그 근거가 얼마나 단단한지 한 번 더 확인해 보는 습관이 도움이 됩니다."
+    },
+    {
+      "kind": "callout",
+      "title": "반사실 질문",
+      "text": "이 조언의 근거가 된 연구가 다시 실험했을 때 같은 결과가 나오지 않았다면, 나는 여전히 같은 결정을 내렸을까?"
+    },
+    {
+      "kind": "heading",
+      "text": "더 생각해볼 질문"
+    },
+    {
+      "kind": "list",
+      "items": [
+        "최근 '연구에 따르면'이라는 말 때문에 믿게 된 재테크 조언이 있는가? 그 연구는 재현되었는가?",
+        "많은 사람이 믿는다는 이유로 어떤 정보를 사실로 받아들인 적이 있는가?",
+        "하나의 근거만으로 내리기에는 너무 큰 돈 결정은 무엇인가?"
+      ]
+    },
+    {
+      "kind": "paragraph",
+      "text": "연구 결과는 소중한 정보이지만, 한 번의 결과가 언제나 같은 결론으로 이어지지는 않습니다. 결과가 다시 확인되었는지, 그리고 내가 그것을 믿는 이유가 증거 때문인지 다수의 믿음 때문인지 확인하는 짧은 점검이, 더 단단한 근거 위에서 돈을 결정하도록 도와줍니다."
+    }
+  ],
+  "thought_experiment": {
+    "title": "'연구에 따르면' 재테크 조언",
+    "prompt": "한 재테크 책에서 '연구에 따르면 이 방법을 쓰면 저축이 크게 늘어난다'는 조언을 읽었습니다. 많은 사람이 이 방법을 추천하고 있습니다. 어떤 접근이 가장 합리적일까요?",
+    "choices": [
+      "많은 사람이 추천하니 믿고 바로 적용한다.",
+      "연구라는 말은 믿을 수 없으니 무시한다.",
+      "근거가 된 연구가 무엇인지, 다른 연구나 재현 연구에서도 같은 결과가 나왔는지 확인하고, 작은 규모로 시험해 본 뒤 적용 범위를 정한다.",
+      "더 많은 사람이 추천할 때까지 기다린다."
+    ],
+    "reflection": "예측 시장 연구들은 집단의 판단이 재현 여부를 어느 정도 가늠하지만 완벽하지 않고, 실제 재현이 훨씬 더 많은 정보를 준다고 보고했습니다. 근거를 확인하고 작게 시험해 보는 것이 다수의 믿음에 기대는 것보다 안전합니다."
+  },
+  "practice": {
+    "title": "근거의 단단함 확인하기",
+    "minutes": 0,
+    "steps": [
+      "최근 따르고 있거나 따르려는 '연구 기반' 돈 관리 조언을 하나 적습니다.",
+      "그 조언이 근거로 드는 연구가 무엇인지, 몇 건인지 찾아 적습니다.",
+      "그 결과가 다른 연구나 재현 연구에서도 확인되었는지 검색해 표시합니다.",
+      "근거의 단단함에 따라 '바로 적용', '작게 시험', '보류' 중 하나를 고르고 이유를 적습니다."
+    ],
+    "rule_template": "나는 [연구 기반 조언]을 따를 때, 근거 연구가 재현되었는지 확인하고 확인되지 않았다면 작은 규모로 시험한 뒤 적용 범위를 정한다."
+  },
+  "source_notes": [
+    {
+      "title": "Using prediction markets to estimate the reproducibility of scientific research",
+      "authors": "Anna Dreber, Thomas Pfeiffer, Johan Almenberg, Siri Isaksson, Brad Wilson, Yiling Chen, Brian A. Nosek, Magnus Johannesson",
+      "year": 2015,
+      "url": "https://doi.org/10.1073/pnas.1516179112",
+      "note": "재현 프로젝트에서 다시 검증된 심리학 연구 44건의 재현 여부를 예측 시장으로 예측한 결과, 예측 시장이 재현 결과를 잘 예측하고 개별 설문보다 나은 성과를 보였다. 검증되는 가설의 사전 확률은 대체로 낮았다(중앙값 9%). Proceedings of the National Academy of Sciences 112(50), 15343-15347."
+    },
+    {
+      "title": "Using prediction markets and forecasting surveys to predict 28 replication outcomes of classic articles in social psychology and judgement and decision making",
+      "authors": "Subramanya Prasad Chandrashekar, Domenico Viganola, Anna Dreber, Magnus Johannesson, Thomas Pfeiffer, Adam Siegel, Gilad Feldman",
+      "year": 2026,
+      "url": "https://doi.org/10.1098/rsos.250377",
+      "note": "고전 실험 28건 중 16건(57%)이 재현되었지만 예측 시장은 70%, 설문은 65%로 예측했다. 재현 결과와 시장 가격의 상관(r=0.43), 설문 믿음의 상관(r=0.26)은 시사적 수준이었고, 실제 재현이 신뢰성에 대해 훨씬 더 많은 정보를 준다고 결론지었다. Royal Society Open Science 13(1), 250377."
+    }
+  ],
+  "author_agent": "claude"
+}
