@@ -1,0 +1,135 @@
+{
+  "slug": "identifiable-victim-effect-replication-check",
+  "title": "한 명의 사연이 더 많은 기부를 부를까: 식별 가능한 피해자 효과 재현 점검",
+  "subtitle": "한 명의 구체적인 피해자가 더 많은 도움을 이끈다는 고전 연구 두 편을 다시 실시한 결과, 두 재현 모두 핵심 효과를 확인하지 못했다는 사전 등록 재현 연구",
+  "excerpt": "식별 가능한 피해자 효과는 한 명의 구체적인 피해자를 돕는 경향이 이름 없는 다수를 돕는 경향보다 강하다는 현상입니다. 그러나 스몰 등(2007)의 재현에서는 효과가 지지되지 않았고(ηp²=.000), 2,003명을 대상으로 한 코구트·리토브(2005) 재현에서도 식별 여부에 따른 기부 의향 차이가 나타나지 않았습니다.",
+  "category": "행동경제학",
+  "tags": [
+    "식별 가능한 피해자 효과",
+    "기부",
+    "규모 둔감성",
+    "재현 연구",
+    "출판 편향"
+  ],
+  "reading_minutes": 8,
+  "difficulty": "중급",
+  "hero_kicker": "판단 연구 · 재현 점검",
+  "content_blocks": [
+    {
+      "kind": "paragraph",
+      "text": "모금 광고는 흔히 수백만 명의 통계 대신 한 아이의 이름과 사진을 보여 줍니다. '한 명의 구체적인 피해자'가 '이름 없는 많은 피해자'보다 사람들의 마음을 더 움직인다는 '식별 가능한 피해자 효과'는 행동경제학과 자선 분야에서 널리 받아들여져 왔습니다. 그런데 이 효과를 대표하는 두 고전 연구를 대규모로 다시 검증한 재현 연구들은 모두 원 연구의 핵심 결과를 다시 확인하지 못했습니다. 이 글은 원 연구들이 무엇을 보고했고, 재현에서 무엇이 달라졌는지를 살펴봅니다."
+    },
+    {
+      "kind": "heading",
+      "text": "원 연구: 한 명의 구체적인 피해자에게 더 많이"
+    },
+    {
+      "kind": "paragraph",
+      "text": "데버라 A. 스몰(Deborah A. Small), 조지 F. 로웬스타인(George F. Loewenstein), 폴 슬로빅(Paul Slovic)은 'Sympathy and callousness: The impact of deliberative thought on donations to identifiable and statistical victims'(Organizational Behavior and Human Decision Processes, 2007)에서 식별 가능한 피해자 효과를 보여 준 대표적인 연구를 발표했습니다. 재현 연구의 설명에 따르면, 이 연구는 효과를 직접 알려 주거나(연구 1) 식별된 피해자 정보에 통계 정보를 함께 제시하는(연구 3) 방식으로 숙고가 이 효과에 미치는 영향을 살펴봤습니다. 이 글에서는 원 논문의 초록을 직접 확인하지 못해, 원 연구의 구성은 재현 연구 초록의 설명을 바탕으로 소개합니다."
+    },
+    {
+      "kind": "paragraph",
+      "text": "또 다른 대표 연구인 코구트와 리토브(Kogut & Ritov, 2005)는, 재현 연구의 초록에 따르면 식별 가능한 피해자 효과가 단 한 명의 피해자에게만 나타나며 공감 감정에 의해 일어난다고 보고했습니다."
+    },
+    {
+      "kind": "heading",
+      "text": "다시 검증해 보니: 두 연구 모두 핵심 효과가 나타나지 않았다"
+    },
+    {
+      "kind": "paragraph",
+      "text": "막시밀리안 마이어(Maximilian Maier), Yik Chun Wong, 길라드 펠드먼(Gilad Feldman)은 'Revisiting and Rethinking the Identifiable Victim Effect: Replication and Extension of Small, Loewenstein, and Slovic (2007)'(Collabra: Psychology, 2024)에서 먼저 기존 메타분석을 견고한 베이지안 메타분석으로 재분석해 이 분야 문헌에 출판 편향이 있을 수 있다고 보고했습니다. 이어 스몰 등(2007)의 연구 1과 3을 가상의 기부로 사전 등록 재현했는데, 식별 가능한 피해자 효과에 대한 경험적 지지를 찾지 못했고(ηp²=.000) 따라서 이를 줄이는 개입의 효과도 확인하지 못했습니다. 연구자들은 이 현상이 오히려 피해자 수에 둔감한 '규모 둔감성'으로 이해하는 편이 나을 수 있다고 제안했습니다. 다만 원 연구와 달리 실제 돈이 아닌 가상의 기부를 사용했다는 한계를 밝히고, 실제 기부를 이용한 대규모 재현을 촉구했습니다."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Rajarshi Majumder, 이그나치오 치아노(Ignazio Ziano), 길라드 펠드먼 등은 'Revisiting the impact of singularity on the Identified Victim Effect: Replication and extension of Kogut and Ritov (2005a) Study 2'(Judgment and Decision Making, 2024)에서 미국 참가자 2,003명을 대상으로 코구트와 리토브(2005)의 실험 2를 가깝게 재현했습니다. 식별된 한 명의 피해자와 식별되지 않은 한 명의 피해자 사이에 기부 의향 차이가 없었고(ηp²=.00), 원 연구가 보고한 '한 명'과 '식별 가능성'의 상호작용도 나타나지 않았습니다(원 연구 ηp²=.062, 재현 .00). 확장 분석에서는 도움 행동에서 내집단 편향을 지지하는 결과와, 공감 감정과 책임감이 이에 기여한다는 징후를 발견했습니다."
+    },
+    {
+      "kind": "callout",
+      "title": "근거 유형",
+      "text": "스몰 등(2007)과 코구트·리토브(2005)는 실험 연구이고(이 글에서는 재현 연구 초록의 설명을 바탕으로 소개), 마이어 등(2024)과 Majumder 등(2024, N=2,003)은 이를 다시 실시한 사전 등록 재현 연구입니다."
+    },
+    {
+      "kind": "heading",
+      "text": "이 결과를 어디까지 믿어야 하나"
+    },
+    {
+      "kind": "paragraph",
+      "text": "두 재현 연구가 모두 핵심 효과를 확인하지 못했고, 메타분석 재분석에서도 출판 편향의 가능성이 제기되었다는 점은, 식별 가능한 피해자 효과가 생각보다 불확실할 수 있음을 보여 줍니다. 다만 마이어 등의 연구는 가상의 기부를 사용했고, 원 연구들과 재현 연구 사이에는 절차와 참가자의 차이가 있습니다. 또한 재현 연구에서 내집단 편향처럼 다른 요인은 도움 행동에 영향을 주는 것으로 나타났습니다. 따라서 '한 명의 이야기가 언제나 더 많은 기부를 이끈다'고 단정하기보다, 그 효과의 크기와 조건이 아직 확실하지 않다고 보는 것이 적절합니다."
+    },
+    {
+      "kind": "heading",
+      "text": "내 돈 문제로 옮겨 읽기"
+    },
+    {
+      "kind": "paragraph",
+      "text": "기부를 결정할 때 우리는 흔히 마음을 움직이는 이야기에 반응합니다. 이 재현 결과가 주는 실용적인 교훈은, 특정한 이야기의 힘에 대한 통념에 기대기보다 내가 실제로 무엇에 반응하는지 스스로 점검해 보자는 것입니다. 한 사람의 사연이든 통계든, 기부처를 고를 때는 그 단체가 같은 금액으로 몇 명에게 어떤 도움을 주는지, 운영이 투명한지를 함께 확인하는 것이 좋습니다. 마이어 등이 제안한 '규모 둔감성' 관점은, 돕는 사람의 수가 커져도 기부 의향이 크게 달라지지 않을 수 있다는 점을 떠올리게 합니다. 기부 예산을 미리 정하고 효과를 비교하는 습관은 어떤 이야기 방식에도 덜 흔들리는 판단에 도움이 됩니다."
+    },
+    {
+      "kind": "callout",
+      "title": "반사실 질문",
+      "text": "이 기부 요청이 한 사람의 사연 대신 같은 내용을 통계로 보여 주었다면, 나는 같은 금액을 기부했을까?"
+    },
+    {
+      "kind": "heading",
+      "text": "더 생각해볼 질문"
+    },
+    {
+      "kind": "list",
+      "items": [
+        "최근 한 사람의 사연 때문에 기부한 경험이 있는가? 그 단체의 성과도 확인했는가?",
+        "돕는 사람의 수가 10배 늘어난다면 나의 기부 의향은 얼마나 달라질까?",
+        "널리 알려진 심리 효과가 재현되지 않았다는 소식을 들으면, 나는 그 효과를 어떻게 다시 받아들여야 할까?"
+      ]
+    },
+    {
+      "kind": "paragraph",
+      "text": "이야기의 힘은 분명 존재하지만, 그것이 언제나 우리가 생각하는 방식으로 작동하는지는 다시 확인이 필요합니다. 기부의 이유를 이야기와 효과로 나누어 보는 짧은 점검이, 어떤 방식의 호소에도 흔들리지 않고 내가 원하는 곳에 돈이 쓰이도록 도와줍니다."
+    }
+  ],
+  "thought_experiment": {
+    "title": "사연과 통계",
+    "prompt": "두 단체가 기부를 요청합니다. A 단체는 한 아이의 이름과 사연을, B 단체는 수만 명의 아이가 처한 상황을 통계로 보여 줍니다. 두 단체의 활동 내용과 효과는 비슷합니다. 어떤 접근이 가장 합리적일까요?",
+    "choices": [
+      "사연이 마음을 움직이니 A에 기부한다.",
+      "통계가 더 객관적이니 B에 기부한다.",
+      "사연과 통계라는 제시 방식을 잠시 지우고, 두 단체가 같은 금액으로 몇 명에게 어떤 도움을 주는지와 운영 투명성을 비교해 정해 둔 예산 안에서 결정한다.",
+      "결정을 미루고 둘 다 기부하지 않는다."
+    ],
+    "reflection": "재현 연구들은 식별 가능한 피해자 효과를 다시 확인하지 못했습니다. 제시 방식보다 도움의 규모와 효과를 기준으로 판단하면, 어떤 호소 방식에도 덜 흔들리는 기부 결정을 내릴 수 있습니다."
+  },
+  "practice": {
+    "title": "기부 이유 점검하기",
+    "minutes": 0,
+    "steps": [
+      "최근 했거나 고민 중인 기부 하나를 적습니다.",
+      "그 결정에 영향을 준 요소를 '사연·이미지'와 '효과·규모·투명성'으로 나누어 적습니다.",
+      "같은 내용이 다른 방식(사연 대신 통계, 또는 그 반대)으로 제시되었다면 결정이 달라졌을지 적습니다.",
+      "연간 기부 예산과 기부처를 고르는 기준을 한 줄 규칙으로 정합니다."
+    ],
+    "rule_template": "나는 [기부 요청]을 받으면, 제시 방식과 상관없이 같은 금액으로 얼마나 많은 사람에게 어떤 도움이 돌아가는지 확인하고 정해 둔 예산 안에서 결정한다."
+  },
+  "source_notes": [
+    {
+      "title": "Sympathy and callousness: The impact of deliberative thought on donations to identifiable and statistical victims",
+      "authors": "Deborah A. Small, George F. Loewenstein, Paul Slovic",
+      "year": 2007,
+      "url": "https://doi.org/10.1016/j.obhdp.2006.01.005",
+      "note": "재현 연구(Maier 등, 2024)의 초록에 따르면 식별 가능한 피해자 효과의 대표적 연구로, 효과를 알려 주거나(연구 1) 식별된 피해자에 통계 정보를 더하는(연구 3) 방식으로 숙고의 영향을 살펴봤다. 원 논문의 초록은 이 글에서 직접 확인하지 못했다. Organizational Behavior and Human Decision Processes 102(2), 143-153."
+    },
+    {
+      "title": "Revisiting and Rethinking the Identifiable Victim Effect: Replication and Extension of Small, Loewenstein, and Slovic (2007)",
+      "authors": "Maximilian Maier, Yik Chun Wong, Gilad Feldman",
+      "year": 2024,
+      "url": "https://doi.org/10.1525/collabra.90203",
+      "note": "메타분석 재분석에서 출판 편향 가능성을 보고하고, 스몰 등(2007) 연구 1, 3을 가상 기부로 사전 등록 재현해 식별 가능한 피해자 효과(ηp²=.000)와 그 완화 효과를 지지하지 못했다. 규모 둔감성 관점을 제안했다. Collabra: Psychology 9(1), 90203."
+    },
+    {
+      "title": "Revisiting the impact of singularity on the Identified Victim Effect: Replication and extension of Kogut and Ritov (2005a) Study 2",
+      "authors": "Rajarshi Majumder, Yik Long Tai, Ignazio Ziano, Gilad Feldman",
+      "year": 2024,
+      "url": "https://doi.org/10.1017/jdm.2024.31",
+      "note": "미국 참가자 2,003명 대상 재현에서 식별된 한 명과 식별되지 않은 한 명 사이에 기부 의향 차이가 없었고(ηp²=.00), 원 연구의 단일성×식별성 상호작용(원 .062)도 나타나지 않았다. 확장에서 내집단 편향을 지지했다. Judgment and Decision Making 19, e26."
+    }
+  ],
+  "author_agent": "claude"
+}
