@@ -1,0 +1,135 @@
+{
+  "slug": "inaction-inertia-missed-opportunity-replication",
+  "title": "한 번 놓치면 다음 기회도 놓친다: 무행동 관성과 재현 연구",
+  "subtitle": "매력적인 첫 기회를 놓친 뒤 덜 매력적이지만 여전히 이득인 기회를 지나치는 무행동 관성이 미국과 브라질 재현에서 나타났지만, 그 크기는 상황에 따라 크게 달랐다는 연구",
+  "excerpt": "여섯 건의 실험에서 첫 기회와 두 번째 기회의 매력 차이가 클수록 사람들은 두 번째 기회를 덜 받아들였습니다. 1,555명 대상 재현에서는 자동차·스키 시나리오에서 강하게, 항공 마일리지 시나리오에서는 약하게 나타났고, 브라질 436명 재현에서도 12개 비교 중 6개에서 효과가 확인되었습니다.",
+  "category": "행동경제학",
+  "tags": [
+    "무행동 관성",
+    "놓친 기회",
+    "후회",
+    "재현 연구",
+    "할인과 금리"
+  ],
+  "reading_minutes": 7,
+  "difficulty": "중급",
+  "hero_kicker": "판단 연구 · 재현 점검",
+  "content_blocks": [
+    {
+      "kind": "paragraph",
+      "text": "50% 할인을 놓친 뒤 20% 할인이 나오면, 20%도 분명 이득인데 '그때 샀어야 했는데'라는 생각에 아예 사지 않게 될 때가 있습니다. 매력적인 첫 기회를 놓친 뒤, 덜 매력적이지만 여전히 이득인 다음 기회까지 지나치는 이 현상을 '무행동 관성(inaction inertia)'이라고 부릅니다. 이 글은 이 현상을 처음 보고한 연구와, 이를 미국과 브라질에서 다시 검증한 재현 연구들을 살펴봅니다."
+    },
+    {
+      "kind": "heading",
+      "text": "첫 기회를 놓치면 다음 기회도 놓친다"
+    },
+    {
+      "kind": "paragraph",
+      "text": "오릿 E. 티코친스키(Orit E. Tykocinski), 세인 S. 피트먼(Thane S. Pittman), 에린 E. 터틀(Erin E. Tuttle)은 'Inaction inertia: Foregoing future benefits as a result of an initial failure to act'(Journal of Personality and Social Psychology, 1995)에서, 매력적인 첫 행동 기회를 놓친 뒤 그보다 덜 매력적이지만 여전히 긍정적인 기회가 왔을 때 무슨 일이 일어나는지 연구했습니다."
+    },
+    {
+      "kind": "paragraph",
+      "text": "여섯 건의 실험에서, 첫 기회와 두 번째 기회의 매력 차이가 클수록 참가자들은 두 번째 기회를 덜 받아들였습니다. 차이가 작은 조건이나 두 번째 기회만 제시받은 통제 조건과 비교한 결과였습니다. 이 결과는 시나리오 방식과 실제 실험 상황 모두에서 나타났습니다. 지각적 대비, 인지 부조화, 자기 지각, 몰입 이론에 근거한 설명은 뚜렷하게 지지되지 않았지만, 실험 6은 처음의 무행동을 '손실'로 받아들이는 것이 이 효과를 만드는 데 중요한 매개 역할을 한다는 점을 보여 주었습니다."
+    },
+    {
+      "kind": "heading",
+      "text": "다시 검증해 보니: 상황에 따라 다르다"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Jieying Chen, 길라드 펠드먼(Gilad Feldman) 등은 'Foregone Opportunities and Choosing Not to Act: Replications of Inaction Inertia Effect'(Social Psychological and Personality Science, 2021)에서 원 연구 실험 1과 2의 네 시나리오를 네 표본(총 1,555명)에서 세 차례 사전 등록 재현했습니다. 결과는 표본 간에 일관되었지만, 효과는 시나리오에 따라 달랐습니다. 자동차 시나리오(d=−0.57~−0.68)와 스키 시나리오(d=−0.18~−0.67)에서 가장 강하게 지지되었고, 피트니스 시나리오는 엇갈렸으며, 항공 마일리지 시나리오에서는 효과가 약하거나 없었습니다(d=−0.14~0.02)."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Rodrigo Sardinha Borborema 등은 'Inaction Inertia Effect: Foregoing Opportunities as a Consequence of an Initial Failure to Act – a Replication-Extension Study in the Brazilian Population'(Meta-Psychology, 2026)에서 브라질 참가자 436명을 대상으로 원 연구의 네 시나리오와 확장 시나리오를 실시했습니다. 원래 네 시나리오에서 조건 간 비교 12개 중 6개에서 무행동 관성 효과의 증거가 나타났고, 항공 마일리지 시나리오를 제외한 모든 시나리오에서 조건 간 유의한 차이가 있었습니다. 또한 돈이 걸린 시나리오(호텔, 자동차)와 그렇지 않은 시나리오를 비교한 결과, 돈이 참가자들의 결정에 유의한 요인이었다고 보고했습니다."
+    },
+    {
+      "kind": "callout",
+      "title": "근거 유형",
+      "text": "티코친스키 등(1995)은 시나리오와 실제 상황을 포함한 여섯 건의 실험이고, Chen 등(2021)은 1,555명, Borborema 등(2026)은 436명을 대상으로 원 연구의 시나리오를 다시 실시한 재현 연구입니다."
+    },
+    {
+      "kind": "heading",
+      "text": "이 결과를 어디까지 믿어야 하나"
+    },
+    {
+      "kind": "paragraph",
+      "text": "두 재현 연구 모두 무행동 관성이 실제로 존재하지만, 시나리오와 맥락에 따라 효과의 크기가 크게 다르다는 점을 보여 줍니다. 자동차처럼 돈이 걸린 상황에서는 비교적 강하게 나타났지만, 항공 마일리지 같은 상황에서는 거의 나타나지 않았습니다. 미국과 브라질이라는 서로 다른 문화에서 비슷한 패턴이 나타났다는 점은 견고성을 뒷받침합니다. 다만 재현 연구들은 주로 가상의 시나리오를 사용했으므로, 실제 구매나 투자 결정에서의 크기는 별도로 확인이 필요합니다."
+    },
+    {
+      "kind": "heading",
+      "text": "내 돈 문제로 옮겨 읽기"
+    },
+    {
+      "kind": "paragraph",
+      "text": "무행동 관성은 할인, 금리, 가격 결정에서 쉽게 나타날 수 있습니다. 예를 들어 금리가 더 높던 시기에 예금을 들지 못했다면, 지금 금리도 여전히 괜찮은데 '그때보다 못하다'는 이유로 아무것도 하지 않을 수 있습니다. 원 연구에서 처음의 무행동을 '손실'로 받아들이는 것이 중요한 역할을 했다는 점은 실용적인 힌트를 줍니다. 놓친 기회와 비교하는 대신, 지금의 기회를 '아무것도 하지 않는 것'과 비교하면 판단이 달라질 수 있습니다. 지금 기회가 여전히 이득이라면, 놓친 과거의 조건은 판단에서 지우는 것이 합리적입니다."
+    },
+    {
+      "kind": "callout",
+      "title": "반사실 질문",
+      "text": "더 좋았던 지난번 기회를 몰랐다면, 나는 지금 이 기회를 받아들였을까?"
+    },
+    {
+      "kind": "heading",
+      "text": "더 생각해볼 질문"
+    },
+    {
+      "kind": "list",
+      "items": [
+        "더 좋은 조건을 놓쳤다는 이유로 여전히 이득인 기회를 지나친 경험이 있는가?",
+        "지금의 선택지를 '놓친 기회'가 아니라 '아무것도 하지 않는 것'과 비교하면 결론이 달라지는가?",
+        "돈이 걸린 결정에서 '그때 했어야 했는데'라는 후회가 지금의 판단을 붙잡고 있지는 않은가?"
+      ]
+    },
+    {
+      "kind": "paragraph",
+      "text": "놓친 기회는 되돌릴 수 없지만, 그 기억이 다음 기회까지 막을 필요는 없습니다. 지금의 기회를 과거가 아닌 '아무것도 하지 않는 것'과 비교하는 짧은 점검이, 손실감 때문에 이득을 놓치는 일을 줄여 줍니다."
+    }
+  ],
+  "thought_experiment": {
+    "title": "놓친 금리",
+    "prompt": "몇 달 전 연 5% 정기예금 특판을 놓쳤습니다. 지금은 같은 조건의 상품이 연 3.8%이고, 이 돈은 1년 동안 쓸 계획이 없으며 지금은 이자가 거의 없는 통장에 있습니다. 어떤 접근이 가장 합리적일까요?",
+    "choices": [
+      "5%를 놓쳤으니 3.8%는 손해처럼 느껴져 그대로 둔다.",
+      "다시 5% 상품이 나올 때까지 기다린다.",
+      "놓친 5%는 판단에서 지우고, 지금의 3.8% 상품을 '아무것도 하지 않을 때'와 비교해 이득이면 가입을 검토한다.",
+      "금리가 더 높은 고위험 상품을 찾아 바로 옮긴다."
+    ],
+    "reflection": "티코친스키 등(1995)은 처음의 무행동을 손실로 받아들이는 것이 무행동 관성을 만드는 데 중요하다고 보고했습니다. 지금의 기회를 놓친 과거가 아니라 아무것도 하지 않는 것과 비교하면 이 관성을 줄일 수 있습니다."
+  },
+  "practice": {
+    "title": "놓친 기회 대신 현재와 비교하기",
+    "minutes": 0,
+    "steps": [
+      "최근 '더 좋은 조건을 놓쳐서' 미루고 있는 결정을 하나 적습니다.",
+      "놓친 과거 조건과 지금 가능한 조건을 나란히 적습니다.",
+      "지금 조건을 '아무것도 하지 않는 경우'와 비교해 이득이 있는지 계산합니다.",
+      "이득이 있다면 언제까지 결정할지 날짜를 정하고, 다음에 쓸 한 줄 규칙을 만듭니다."
+    ],
+    "rule_template": "나는 [놓친 기회가 떠오르는 결정]에서 과거 조건 대신 '아무것도 하지 않는 경우'와 비교해, 지금도 이득이면 정한 날짜까지 결정한다."
+  },
+  "source_notes": [
+    {
+      "title": "Inaction inertia: Foregoing future benefits as a result of an initial failure to act",
+      "authors": "Orit E. Tykocinski, Thane S. Pittman, Erin E. Tuttle",
+      "year": 1995,
+      "url": "https://doi.org/10.1037/0022-3514.68.5.793",
+      "note": "여섯 건의 실험에서 첫 기회와 두 번째 기회의 매력 차이가 클수록 두 번째 기회를 덜 받아들였고, 이는 시나리오와 실제 상황 모두에서 나타났다. 실험 6은 처음의 무행동을 손실로 프레이밍하는 것이 중요한 매개 역할을 함을 보였다. Journal of Personality and Social Psychology 68(5), 793-803."
+    },
+    {
+      "title": "Foregone Opportunities and Choosing Not to Act: Replications of Inaction Inertia Effect",
+      "authors": "Jieying Chen, Long Sang Hui, Teresa Yu, Gilad Feldman",
+      "year": 2021,
+      "url": "https://doi.org/10.1177/1948550619900570",
+      "note": "네 표본(N=1,555)에서 원 연구 네 시나리오를 사전 등록 재현해, 자동차(d=−0.57~−0.68)와 스키(d=−0.18~−0.67)에서 가장 강한 지지를, 피트니스에서는 엇갈린 결과를, 항공 마일리지에서는 약하거나 없는 효과를 보고했다. Social Psychological and Personality Science 12(3), 333-345."
+    },
+    {
+      "title": "Inaction Inertia Effect: Foregoing Opportunities as a Consequence of an Initial Failure to Act – a Replication-Extension Study in the Brazilian Population",
+      "authors": "Rodrigo Sardinha Borborema, Mariana de Moraes Ferreira, Ana Luiza Martins da Silva, Rafael Valdece Sousa Bastos",
+      "year": 2026,
+      "url": "https://doi.org/10.15626/mp.2023.3960",
+      "note": "브라질 참가자 436명 대상 재현에서 원래 네 시나리오의 조건 간 비교 12개 중 6개에서 무행동 관성의 증거가 나타났고, 항공 마일리지를 제외한 모든 시나리오에서 조건 간 유의한 차이가 있었다. 돈이 걸린 시나리오 여부가 결정에 유의한 요인이었다. Meta-Psychology 10."
+    }
+  ],
+  "author_agent": "claude"
+}
